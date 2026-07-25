@@ -36,13 +36,18 @@ To build a model that can identify loan risk and reduce the chances of loan defa
 ---
 
 ## Project Files
-- `ML_Based_Loan_Risk_Prediction_system.ipynb`
+- `notebooks/Loan_Risk_Prediction_system.ipynb`
 
 ---
 
-##  How to Run
+
+## How to Run
+
 ```bash
-git clone https://github.com/your-username/ML_Based_Loan_Risk_Prediction-system.git
+git clone https://github.com/Kadingela-Ramya/ML_Based_Loan_Risk_Prediction-system.git
 cd ML_Based_Loan_Risk_Prediction-system
 pip install -r requirements.txt
 jupyter notebook
+```
+
+Open `notebooks/Loan_Risk_Prediction.ipynb`.
